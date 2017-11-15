@@ -1,4 +1,3 @@
-# Google Java Style Guide
 > Google Java Style Guide. (n.d.). Retrieved November 10, 2017, from<br>
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://google.github.io/styleguide/javaguide.html
 
